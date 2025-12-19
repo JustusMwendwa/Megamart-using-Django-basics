@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - megamart</title>
+
+    {% load static %}
+    <style>
+        h1{
+            text-align: center;
+            font-size: 48px;
+            color: red;
+
+
+        }
+        h2{
+            text-align: center;
+
+        }
+        img{
+            width: 280px;
+            height: 200px;
+        }
+
+
+
+
+    </style>
+
+</head>
+<body>
+    <h1>welcome to megamart</h1>
+
+    <a href="{% url 'about'%}">About</a>
+    <a href="{% url 'products'%}">products</a>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus hic quisquam eligendi veniam error magni fugiat dolore mollitia amet ea beatae corporis tenetur temporibus soluta, laboriosam a cupiditate exercitationem ad.
+    Blanditiis rem placeat dolorem fugit expedita vero, aspernatur dolore ad ex exercitationem quam? Placeat doloribus dicta harum voluptate nesciunt sapiente nulla eligendi tempore, dolore sint et mollitia, iusto possimus aliquam?</p>
+
+    <h2>our products</h2>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur doloremque quis tempora accusantium, corrupti saepe consectetur est officiis cumque nulla et dignissimos, quo esse asperiores quia distinctio necessitatibus earum reprehenderit.
+    Sapiente repellat, doloribus quam ad commodi voluptatum consequuntur nesciunt voluptatem placeat! Sed atque quae numquam. Praesentium accusamus ab corporis et quos eligendi eveniet sunt, maxime vel distinctio id neque iure.</p>
+
+    <img src="{% static 'images/watch1.png'%}" alt="">
+    <img src="{% static 'images/watch2.png'%}" alt="">
+    <img src="{% static 'images/watch3.png'%}" alt="">
+    <img src="{% static 'images/watch4.png'%}" alt="">
+    <img src="{% static 'images/watch5.png'%}" alt="">
+    <img src="{% static 'images/watch6.png'%}" alt="">
+    <img src="{% static 'images/watch7.png'%}" alt="">
+    <img src="{% static 'images/watch8.png'%}" alt="">
+
+
+    
+</body>
+</html>
